@@ -1,0 +1,268 @@
+
+/* App.css - English Learning Chatbot */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f1f5ff;
+  color: #26324b;
+}
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Header */
+
+header {
+  background: linear-gradient(135deg, #4338ca, #7c3aed);
+  color: white;
+  text-align: center;
+  padding: 30px 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  font-size: 30px;
+  margin-bottom: 8px;
+}
+
+header p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+/* Main Layout */
+
+main {
+  max-width: 1250px;
+  margin: 30px auto;
+  padding: 15px;
+  display: grid;
+  grid-template-columns: 270px 1fr;
+  gap: 25px;
+}
+
+/* Sidebar */
+
+aside {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+  height: fit-content;
+}
+
+aside h2 {
+  color: #4338ca;
+  font-size: 21px;
+  margin-bottom: 22px;
+}
+
+aside button {
+  display: block;
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 13px;
+  border: none;
+  border-radius: 9px;
+  background: #eef2ff;
+  color: #4338ca;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+aside button:hover {
+  background: #4338ca;
+  color: white;
+  transform: translateX(4px);
+}
+
+/* Chat Container */
+
+.chat {
+  background: white;
+  border-radius: 16px;
+  padding: 22px;
+  min-height: 620px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+/* Chat Title */
+
+.chat-title {
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 18px;
+  margin-bottom: 15px;
+}
+
+.chat-title h2 {
+  font-size: 21px;
+  color: #4338ca;
+  margin-bottom: 8px;
+}
+
+.chat-title span {
+  color: #16a34a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Chat Messages */
+
+.messages {
+  flex: 1;
+  padding: 15px 5px;
+  overflow-y: auto;
+  max-height: 440px;
+  min-height: 350px;
+}
+
+.message {
+  max-width: 80%;
+  width: fit-content;
+  padding: 14px 18px;
+  margin-bottom: 18px;
+  border-radius: 14px;
+  font-size: 15px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+/* Bot Message */
+
+.bot {
+  background: #eef2ff;
+  color: #27346b;
+  border-bottom-left-radius: 3px;
+  margin-right: auto;
+}
+
+/* User Message */
+
+.user {
+  background: linear-gradient(135deg, #4338ca, #6366f1);
+  color: white;
+  border-bottom-right-radius: 3px;
+  margin-left: auto;
+}
+
+/* Input Area */
+
+.input-area {
+  display: flex;
+  gap: 12px;
+  padding-top: 18px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.input-area input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-area input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.12);
+}
+
+/* Send Button */
+
+.input-area button {
+  padding: 14px 25px;
+  background: #4338ca;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.input-area button:hover {
+  background: #312e81;
+  transform: translateY(-2px);
+}
+
+.input-area button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Scrollbar */
+
+.messages::-webkit-scrollbar {
+  width: 6px;
+}
+
+.messages::-webkit-scrollbar-thumb {
+  background: #c7d2fe;
+  border-radius: 10px;
+}
+
+/* Mobile Responsive Design */
+
+@media (max-width: 750px) {
+  header h1 {
+    font-size: 23px;
+  }
+
+  main {
+    grid-template-columns: 1fr;
+    margin: 15px auto;
+    gap: 15px;
+  }
+
+  aside {
+    padding: 18px;
+  }
+
+  aside button {
+    padding: 12px;
+  }
+
+  .chat {
+    min-height: 550px;
+    padding: 15px;
+  }
+
+  .chat-title h2 {
+    font-size: 18px;
+  }
+
+  .message {
+    max-width: 90%;
+    font-size: 14px;
+  }
+
+  .input-area {
+    gap: 7px;
+  }
+
+  .input-area input {
+    padding: 12px;
+  }
+
+  .input-area button {
+    padding: 12px 15px;
+  }
+}
